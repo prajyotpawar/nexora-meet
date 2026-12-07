@@ -1,0 +1,16 @@
+Django==5.2.6
+gunicorn
+daphne
+whitenoise
+dj-database-url
+psycopg2-binary
+python-dotenv
+channels
+channels-redis
+djangorestframework
+django-crispy-forms
+crispy-bootstrap5
+requests
+PyJWT
+cryptography
+Pillow
